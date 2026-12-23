@@ -1,0 +1,8 @@
+4db0762ccb90bb44be2e7e5ec6835dacee4532fb0213f2638e97c317eb1f368e  evidence/real-czi/czi-8.5.0-audit.json
+35cf9d443e7e46ff386b9370bae8cfba7b12ace8414125fb3a1e8be806e8ff6a  evidence/real-czi/czi-8.5.0-projection.xml
+b7034e152eb3f153d07e24a23c2f6385b3613ff8225765433de734ef23cfe671  evidence/real-czi/czi-9.0.0-audit.json
+a5f4395505a619a723a98ce5de795c406a757995cd2a63b8e205fed85bae8ac8  evidence/real-czi/czi-9.0.0-projection.xml
+62f017a9a6c5c8808f15d4e208d2405e31f4c964242440bcb8b3dead34d7b5ff  evidence/real-czi/native-czi-results.json
+f02de30b2a82e0e39cfee925da0d6448a348094f33d68c8bb7de6f6144ec2a88  ci/verify_czi.py
+# 0aa95b76e95ae48ac5aa10670e58f6600ad7490f318cb094533899493edcd26b  .github/workflows/native-czi.yml (original supplement workflow, before adding PYTHONUTF8)
+# 4cabf8a55617a18011f805ecc2b70bc56b8c7fb4ce16bffe20dd64739db823c2  README.md (original supplement README, before merge edits; not included)

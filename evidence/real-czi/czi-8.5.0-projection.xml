@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OME xmlns="http://www.openmicroscopy.org/Schemas/OME/2016-06">
+  <Image ID="Image:0">
+    <Pixels ID="Pixels:0" DimensionOrder="XYCZT" Type="uint16" SizeX="487" SizeY="486" SizeZ="1" SizeC="1" SizeT="1" PhysicalSizeX="0.09999999999999999" PhysicalSizeY="0.09999999999999999" PhysicalSizeXUnit="µm" PhysicalSizeYUnit="µm" />
+  </Image>
+  <Image ID="Image:1">
+    <Pixels ID="Pixels:1" DimensionOrder="XYCZT" Type="uint16" SizeX="243" SizeY="243" SizeZ="1" SizeC="1" SizeT="1" PhysicalSizeX="0.09999999999999999" PhysicalSizeY="0.09999999999999999" PhysicalSizeXUnit="µm" PhysicalSizeYUnit="µm" />
+  </Image>
+  <Image ID="Image:2">
+    <Pixels ID="Pixels:2" DimensionOrder="XYCZT" Type="uint16" SizeX="1408" SizeY="1177" SizeZ="1" SizeC="1" SizeT="1" PhysicalSizeX="0.09999999999999999" PhysicalSizeY="0.09999999999999999" PhysicalSizeXUnit="µm" PhysicalSizeYUnit="µm" />
+  </Image>
+  <Image ID="Image:3">
+    <Pixels ID="Pixels:3" DimensionOrder="XYCZT" Type="uint16" SizeX="704" SizeY="588" SizeZ="1" SizeC="1" SizeT="1" PhysicalSizeX="0.09999999999999999" PhysicalSizeY="0.09999999999999999" PhysicalSizeXUnit="µm" PhysicalSizeYUnit="µm" />
+  </Image>
+  <Image ID="Image:4">
+    <Pixels ID="Pixels:4" DimensionOrder="XYCZT" Type="uint16" SizeX="256" SizeY="256" SizeZ="1" SizeC="1" SizeT="1" PhysicalSizeX="0.09999999999999999" PhysicalSizeY="0.09999999999999999" PhysicalSizeXUnit="µm" PhysicalSizeYUnit="µm" />
+  </Image>
+</OME>

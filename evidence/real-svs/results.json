@@ -1,0 +1,86 @@
+{
+  "8.5.0": {
+    "original_xml_sha256": "4a2db442c9916a0ec29aceaf3b768347e256308ebe59eda8060d831a73ccf32b",
+    "projection_sha256": "7f2d09f8384a403ce4dfb52d9e8bf5602e4e4b819e0344274c38f62d148e811e",
+    "exit": 2,
+    "stdout": null,
+    "stderr": "Invalid input: missing physical size or unsupported X unit: '\u00b5m'"
+  },
+  "9.0.0": {
+    "original_xml_sha256": "850cfd63c16e2ffe9b46c4f90a999b3468691892fd20ea5878afb9c2e87c67a7",
+    "projection_sha256": "4670abe5410375d00166e136482cc025f021c4540075c96c52bf90d74704ef5e",
+    "exit": 0,
+    "stdout": {
+      "input_sha256": "850cfd63c16e2ffe9b46c4f90a999b3468691892fd20ea5878afb9c2e87c67a7",
+      "tolerance_percent": 1.0,
+      "levels": [
+        {
+          "image_id": "Image:0",
+          "size_xy": [
+            23999,
+            8015
+          ],
+          "pixel_um": [
+            0.4967,
+            0.4967
+          ],
+          "extent_um": [
+            11920.3033,
+            3981.0505
+          ],
+          "relative_delta_percent_xy": [
+            0.0,
+            0.0
+          ],
+          "within_tolerance": true
+        },
+        {
+          "image_id": "Image:1",
+          "size_xy": [
+            5999,
+            2003
+          ],
+          "pixel_um": [
+            1.9870483913985664,
+            1.9870483913985664
+          ],
+          "extent_um": [
+            11920.3033,
+            3980.0579279713284
+          ],
+          "relative_delta_percent_xy": [
+            0.0,
+            -0.02493241491590137
+          ],
+          "within_tolerance": true
+        },
+        {
+          "image_id": "Image:2",
+          "size_xy": [
+            2999,
+            1001
+          ],
+          "pixel_um": [
+            3.974759353117706,
+            3.974759353117706
+          ],
+          "extent_um": [
+            11920.3033,
+            3978.7341124708237
+          ],
+          "relative_delta_percent_xy": [
+            0.0,
+            -0.058185333975946385
+          ],
+          "within_tolerance": true
+        }
+      ],
+      "consistent": true
+    },
+    "stderr": "",
+    "incorrect_group_with_associated_image": {
+      "exit": 2,
+      "stderr": "Invalid input: missing physical size or unsupported X unit: '\u00b5m'"
+    }
+  }
+}

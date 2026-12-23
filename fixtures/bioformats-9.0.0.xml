@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OME xmlns="http://www.openmicroscopy.org/Schemas/OME/2016-06" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openmicroscopy.org/Schemas/OME/2016-06 http://www.openmicroscopy.org/Schemas/OME/2016-06/ome.xsd">
+   <Image ID="Image:0" Name="pyramid">
+      <Pixels BigEndian="false" DimensionOrder="XYZCT" ID="Pixels:0" Interleaved="false" PhysicalSizeX="0.25" PhysicalSizeXUnit="µm" PhysicalSizeY="0.5" PhysicalSizeYUnit="µm" SignificantBits="8" SizeC="1" SizeT="1" SizeX="1024" SizeY="512" SizeZ="1" Type="uint8">
+         <Channel ID="Channel:0:0" SamplesPerPixel="1">
+            <LightPath/>
+         </Channel>
+         <MetadataOnly/>
+      </Pixels>
+   </Image>
+   <Image ID="Image:1" Name="pyramid&amp;sizeX=1024&amp;sizeY=512&amp;resolutions=3&amp;resolutionScale=2&amp;physicalSizeX=0.25&amp;physicalSizeY=0.5.fake #2">
+      <Pixels BigEndian="false" DimensionOrder="XYZCT" ID="Pixels:1" Interleaved="false" PhysicalSizeX="0.5" PhysicalSizeXUnit="µm" PhysicalSizeY="1.0" PhysicalSizeYUnit="µm" SignificantBits="8" SizeC="1" SizeT="1" SizeX="512" SizeY="256" SizeZ="1" Type="uint8">
+         <Channel ID="Channel:1:0" SamplesPerPixel="1">
+            <LightPath/>
+         </Channel>
+         <MetadataOnly/>
+      </Pixels>
+   </Image>
+   <Image ID="Image:2" Name="pyramid&amp;sizeX=1024&amp;sizeY=512&amp;resolutions=3&amp;resolutionScale=2&amp;physicalSizeX=0.25&amp;physicalSizeY=0.5.fake #3">
+      <Pixels BigEndian="false" DimensionOrder="XYZCT" ID="Pixels:2" Interleaved="false" PhysicalSizeX="1.0" PhysicalSizeXUnit="µm" PhysicalSizeY="2.0" PhysicalSizeYUnit="µm" SignificantBits="8" SizeC="1" SizeT="1" SizeX="256" SizeY="128" SizeZ="1" Type="uint8">
+         <Channel ID="Channel:2:0" SamplesPerPixel="1">
+            <LightPath/>
+         </Channel>
+         <MetadataOnly/>
+      </Pixels>
+   </Image>
+</OME>

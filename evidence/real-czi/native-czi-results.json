@@ -1,0 +1,236 @@
+{
+  "8.5.0": {
+    "series_count": 3,
+    "pyramid_resolutions": [
+      2,
+      2
+    ],
+    "results": [
+      {
+        "group": [
+          "Image:0",
+          "Image:1"
+        ],
+        "exit": 1,
+        "audit": {
+          "input_sha256": "57d4f76ac9223d33fa52e6bdfd06678a8f055286320f8fda2b1e6f0781a97412",
+          "tolerance_percent": 1.0,
+          "levels": [
+            {
+              "image_id": "Image:0",
+              "size_xy": [
+                487,
+                486
+              ],
+              "pixel_um": [
+                0.09999999999999999,
+                0.09999999999999999
+              ],
+              "extent_um": [
+                48.699999999999996,
+                48.599999999999994
+              ],
+              "relative_delta_percent_xy": [
+                0.0,
+                0.0
+              ],
+              "within_tolerance": true
+            },
+            {
+              "image_id": "Image:1",
+              "size_xy": [
+                243,
+                243
+              ],
+              "pixel_um": [
+                0.09999999999999999,
+                0.09999999999999999
+              ],
+              "extent_um": [
+                24.299999999999997,
+                24.299999999999997
+              ],
+              "relative_delta_percent_xy": [
+                -50.10266940451745,
+                -50.0
+              ],
+              "within_tolerance": false
+            }
+          ],
+          "consistent": false
+        }
+      },
+      {
+        "group": [
+          "Image:2",
+          "Image:3"
+        ],
+        "exit": 1,
+        "audit": {
+          "input_sha256": "57d4f76ac9223d33fa52e6bdfd06678a8f055286320f8fda2b1e6f0781a97412",
+          "tolerance_percent": 1.0,
+          "levels": [
+            {
+              "image_id": "Image:2",
+              "size_xy": [
+                1408,
+                1177
+              ],
+              "pixel_um": [
+                0.09999999999999999,
+                0.09999999999999999
+              ],
+              "extent_um": [
+                140.79999999999998,
+                117.69999999999999
+              ],
+              "relative_delta_percent_xy": [
+                0.0,
+                0.0
+              ],
+              "within_tolerance": true
+            },
+            {
+              "image_id": "Image:3",
+              "size_xy": [
+                704,
+                588
+              ],
+              "pixel_um": [
+                0.09999999999999999,
+                0.09999999999999999
+              ],
+              "extent_um": [
+                70.39999999999999,
+                58.8
+              ],
+              "relative_delta_percent_xy": [
+                -50.0,
+                -50.042480883602366
+              ],
+              "within_tolerance": false
+            }
+          ],
+          "consistent": false
+        }
+      }
+    ]
+  },
+  "9.0.0": {
+    "series_count": 3,
+    "pyramid_resolutions": [
+      2,
+      2
+    ],
+    "results": [
+      {
+        "group": [
+          "Image:0",
+          "Image:1"
+        ],
+        "exit": 0,
+        "audit": {
+          "input_sha256": "a65d6f0b27bd99206992ad0a95dd7bf28329c6074c7b99cfdfcedc5db8bf116d",
+          "tolerance_percent": 1.0,
+          "levels": [
+            {
+              "image_id": "Image:0",
+              "size_xy": [
+                487,
+                486
+              ],
+              "pixel_um": [
+                0.09999999999999999,
+                0.09999999999999999
+              ],
+              "extent_um": [
+                48.699999999999996,
+                48.599999999999994
+              ],
+              "relative_delta_percent_xy": [
+                0.0,
+                0.0
+              ],
+              "within_tolerance": true
+            },
+            {
+              "image_id": "Image:1",
+              "size_xy": [
+                243,
+                243
+              ],
+              "pixel_um": [
+                0.20041152263374482,
+                0.19999999999999998
+              ],
+              "extent_um": [
+                48.69999999999999,
+                48.599999999999994
+              ],
+              "relative_delta_percent_xy": [
+                -1.1102230246251565e-14,
+                0.0
+              ],
+              "within_tolerance": true
+            }
+          ],
+          "consistent": true
+        }
+      },
+      {
+        "group": [
+          "Image:2",
+          "Image:3"
+        ],
+        "exit": 0,
+        "audit": {
+          "input_sha256": "a65d6f0b27bd99206992ad0a95dd7bf28329c6074c7b99cfdfcedc5db8bf116d",
+          "tolerance_percent": 1.0,
+          "levels": [
+            {
+              "image_id": "Image:2",
+              "size_xy": [
+                1408,
+                1177
+              ],
+              "pixel_um": [
+                0.09999999999999999,
+                0.09999999999999999
+              ],
+              "extent_um": [
+                140.79999999999998,
+                117.69999999999999
+              ],
+              "relative_delta_percent_xy": [
+                0.0,
+                0.0
+              ],
+              "within_tolerance": true
+            },
+            {
+              "image_id": "Image:3",
+              "size_xy": [
+                704,
+                588
+              ],
+              "pixel_um": [
+                0.19999999999999998,
+                0.20017006802721088
+              ],
+              "extent_um": [
+                140.79999999999998,
+                117.7
+              ],
+              "relative_delta_percent_xy": [
+                0.0,
+                2.220446049250313e-14
+              ],
+              "within_tolerance": true
+            }
+          ],
+          "consistent": true
+        }
+      }
+    ]
+  }
+}

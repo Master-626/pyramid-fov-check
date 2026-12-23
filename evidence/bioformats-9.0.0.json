@@ -1,0 +1,67 @@
+{
+  "input_sha256": "58cddc22270da08756d22616db16c1c1e9df084659f8ebdebfec90059ab592a7",
+  "tolerance_percent": 1.0,
+  "levels": [
+    {
+      "image_id": "Image:0",
+      "size_xy": [
+        1024,
+        512
+      ],
+      "pixel_um": [
+        0.25,
+        0.5
+      ],
+      "extent_um": [
+        256.0,
+        256.0
+      ],
+      "relative_delta_percent_xy": [
+        0.0,
+        0.0
+      ],
+      "within_tolerance": true
+    },
+    {
+      "image_id": "Image:1",
+      "size_xy": [
+        512,
+        256
+      ],
+      "pixel_um": [
+        0.5,
+        1.0
+      ],
+      "extent_um": [
+        256.0,
+        256.0
+      ],
+      "relative_delta_percent_xy": [
+        0.0,
+        0.0
+      ],
+      "within_tolerance": true
+    },
+    {
+      "image_id": "Image:2",
+      "size_xy": [
+        256,
+        128
+      ],
+      "pixel_um": [
+        1.0,
+        2.0
+      ],
+      "extent_um": [
+        256.0,
+        256.0
+      ],
+      "relative_delta_percent_xy": [
+        0.0,
+        0.0
+      ],
+      "within_tolerance": true
+    }
+  ],
+  "consistent": true
+}
